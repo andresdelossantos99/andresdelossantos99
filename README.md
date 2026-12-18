@@ -1,117 +1,75 @@
-# Hola 👋 soy Andres De Los Santos
 
-### Desarrollador full stack de Argentina
-  
+# Andrés de los Santos
 
-- 🔭 Actualmente trabajo en henry, roots cooperativa y proyectos freelance 
-  
-- 🔭 Me encuentro en La Plata Buenos Aires Argentina
+**Backend & Full Stack Developer Junior | Teaching Assistant en Henry**
 
-- 🏄‍♀️ Amante de la playa y las olas de la costa atlantica
-  
- - 🏄‍♀️ Contacto 🗣 andresdelossantos99@gmail.com
-    
-  
+Argentina · Abierto a oportunidades de desarrollo de software en equipos remotos.
 
-<br/>  
+[LinkedIn](https://www.linkedin.com/in/andres-de-los-santos-48382a349/) · [Contacto por email](mailto:andresdelossantos99@gmail.com)
 
+## Sobre mí
 
-## Tech Stack en los que trabajo 
+Soy desarrollador Full Stack con orientación al backend. Trabajo principalmente con TypeScript, Node.js, NestJS y PostgreSQL, construyendo APIs REST, modelando datos e integrando servicios externos.
 
-<div align="center">
-  <!-- Core Front/Back -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nextdotjs/ffffff" height="40" alt="nextjs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm" />
+Combino experiencia de desarrollo en un entorno profesional, mentoría técnica y más de una década de trayectoria laboral en gestión de equipos y procesos de negocio. Me interesa construir software mantenible, resolver problemas concretos y asumir responsabilidad sobre el código que entrego.
 
-  <!-- Backend stack -->
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nestjs/E0234E" height="40" alt="nestjs" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/typeorm/ffffff" height="40" alt="typeorm" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="40" alt="swagger" />
+## Experiencia profesional
 
-  <!-- Data -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql" />
+### Backend Developer Intern — Bictus (Colombia)
+**Agosto – noviembre de 2025 · Remoto**
 
-  <!-- Frontend UI -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/radixui/ffffff" height="40" alt="radix-ui" />
+Responsable del backend de MourAImpart, plataforma de búsqueda de baterías compatibles con vehículos, desplegada y entregada al cliente.
 
-  <!-- Integraciones -->
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/cloudinary" height="40" alt="cloudinary" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mapbox/ffffff" height="40" alt="mapbox" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/axios" height="40" alt="axios" />
-  <img width="12" />
-  <!-- Mercado Pago con tamaño fijo 40x40 -->
-  <img src="https://cdn.simpleicons.org/mercadopago/00B1EA" height="40" width="40" alt="mercado-pago" style="vertical-align: middle;" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="40" alt="supabase" />
+- API REST con **46 operaciones HTTP** y un modelo relacional de **11 entidades**.
+- Catálogo de **más de 15.000 vehículos**, con filtros dinámicos de compatibilidad y consultas SQL avanzadas.
+- Autenticación JWT, autorización por roles, transacciones y gestión de imágenes mediante Cloudinary.
+- Endpoints para integrar el backend con workflows de n8n y Gemini, desarrollados por otros integrantes del equipo.
+- Documentación con Swagger, trabajo en un equipo multidisciplinario de cuatro personas y participación en el despliegue en DigitalOcean.
 
-  <!-- Tools -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/github/ffffff" height="40" alt="github" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode" />
+**Stack:** TypeScript, NestJS, PostgreSQL, Supabase, TypeORM, Swagger.
 
-  <!-- Collaboration & AI -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" height="40" alt="slack" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/anydesk/EF443B" height="40" alt="anydesk" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/obsidian/7C3AED" height="40" alt="obsidian" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/openai/ffffff" height="40" alt="openai" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/anthropic/ffffff" height="40" alt="anthropic" />
-</div>
+### Teaching Assistant — Henry
+**Junio de 2025 – actualidad · Remoto**
 
+Acompaño cohortes Full Stack mediante espacios de consulta, resolución de dudas, debugging, actividades prácticas y orientación en proyectos. Colaboro con instructores y estudiantes para reforzar conceptos de JavaScript, TypeScript, Node.js, SQL y Git.
 
+### Cofundador y tesorero — ROOTS Cooperativa
+**Octubre de 2013 – actualidad**
 
+Experiencia en coordinación de equipos en una organización de más de 20 integrantes, gestión operativa, análisis de indicadores y estandarización de procesos. Esta trayectoria me ayuda a comprender los requerimientos de negocio antes de convertirlos en software.
 
+## Proyectos seleccionados
 
-###
+| Proyecto | Qué demuestra | Enlaces |
+|---|---|---|
+| **API REST de autores y publicaciones** | Node.js, Express y PostgreSQL; filtros, paginación, validaciones, Swagger y 30 pruebas de integración documentadas con Supertest. | [Repositorio](https://github.com/andresdelossantos99/ApiRest-Libros) |
+| **ROOTS Comunidad** | Proyecto colaborativo para una organización real: usuarios, autenticación, visitas, pagos, donaciones e imágenes. | [Backend](https://github.com/roots-cooperativa-dev/Back-end-Repository) · [Frontend](https://github.com/roots-cooperativa-dev/frontend-rootscoop) · [Demo](https://frontend-rootscoop.vercel.app/) |
+| **TagPets** — En desarrollo | E-commerce independiente con Next.js, NestJS, PostgreSQL y Prisma. Diseño de catálogo, checkout, personalización y pagos mediante Mercado Pago. | [Repositorio](https://github.com/andresdelossantos99/tagpets) |
 
-<br/>  
+## Stack tecnológico
 
+- **Backend:** JavaScript, TypeScript, Node.js, NestJS, Express, REST APIs, JWT, Swagger.
+- **Bases de datos:** SQL, PostgreSQL, Supabase, TypeORM, Prisma.
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS.
+- **Testing y colaboración:** Supertest, Git, GitHub, Jira.
+- **Integraciones y despliegue:** n8n, Gemini, Cloudinary, Mercado Pago, Mapbox, DigitalOcean, Vercel y Render.
 
-## Mis redes sociales   
-<div align="center">
-<a href="https://www.linkedin.com/in/andres-de-los-santos-48382a349/" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.youtube.com/@rootscooperativa561" target="_blank">
-<img src=https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white alt=youtube style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.instagram.com/roots_cooperativa/#" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" style="margin-bottom: 5px;" />
-</a>
+## Cómo trabajo
 
-</div>  
-  
+- Entiendo el problema y sus restricciones antes de elegir una solución.
+- Priorizo la simplicidad, las validaciones y la integridad de los datos.
+- Documento decisiones técnicas y utilizo pruebas para verificar el comportamiento.
+- Uso IA como herramienta de apoyo, revisando y validando el código generado sin delegar mi criterio técnico.
 
-<br/>  
+## Formación y certificaciones
+
+- Full Stack Web Developer — Henry (2025).
+- Claude Code 101 — Anthropic (2026).
+- AI Fluency: Framework and Foundations — Anthropic (2026).
+- Inglés B2 — [EF SET (53/100)](https://cert.efset.org/es/94YLU1), con foco en lectura de documentación técnica.
+
+## Contacto
+
+Busco incorporarme a un equipo como Backend Developer o Full Stack Developer Junior, aportar desde mi experiencia y seguir creciendo profesionalmente.
+
+[LinkedIn](https://www.linkedin.com/in/andres-de-los-santos-48382a349/) · [andresdelossantos99@gmail.com](mailto:andresdelossantos99@gmail.com)
