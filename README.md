@@ -34,7 +34,7 @@ Responsable del backend de MourAImpart, plataforma de búsqueda de baterías com
 Acompaño cohortes Full Stack mediante espacios de consulta, resolución de dudas, debugging, actividades prácticas y orientación en proyectos. Colaboro con instructores y estudiantes para reforzar conceptos de JavaScript, TypeScript, Node.js, SQL y Git.
 
 ### Cofundador y tesorero — ROOTS Cooperativa
-**Octubre de 2013 – actualidad**
+**Octubre de 2013 – Diciembre de 2026**
 
 Experiencia en coordinación de equipos en una organización de más de 20 integrantes, gestión operativa, análisis de indicadores y estandarización de procesos. Esta trayectoria me ayuda a comprender los requerimientos de negocio antes de convertirlos en software.
 
